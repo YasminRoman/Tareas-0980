@@ -16,4 +16,3 @@ plt.show() #Resultado de la grafica
 
 z = input ("Ingrese un valor cualquiera: ") #Se solicita al usuario que ingrese un valor para la variable z
 print(f"Ingresaste el valor: {z}") #Se imprime el valor ingresado por el usuario
-
