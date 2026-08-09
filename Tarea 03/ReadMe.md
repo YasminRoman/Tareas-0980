@@ -1,0 +1,2 @@
+Para ejercutar este programa, se necesita el siguiente listado de archivos: modeloEigenFace, modeloFisherFace, modeloLBPHFace.
+Estos se pueden hallar en los recursos que provee OpenCV, en su sitio web o en sus documentos oficiales.
