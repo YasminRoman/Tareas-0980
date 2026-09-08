@@ -1,2 +1,5 @@
-*.xml
-Tarea 03/data/
+*env*/
+venv/
+.env/
+__pycache__/
+*.pyc
